@@ -115,7 +115,7 @@ jobs:
         if: ${{ !cancelled() && inputs.run-tests }}
         # A fork PR's token cannot create check runs; the test step already gates the job.
         continue-on-error: true
-        uses: dorny/test-reporter@d1b5dff021aa968b288b02285a8bf47471c5928a # v3.2.0
+        uses: dorny/test-reporter@cfe4f467e06cc05e761e95598cef167f4cdde525 # v3.3.1
         with:
           name: Test results
           path: ${{ runner.temp }}/testresults/**/*.trx
@@ -134,7 +134,7 @@ jobs:
       - name: Merge coverage
         id: coverage
         if: ${{ !cancelled() && steps.find-coverage.outputs.found == 'true' }}
-        uses: danielpalme/ReportGenerator-GitHub-Action@861674232075b2c6bd1405a04c4bb9b150653e81 # 5.5.12
+        uses: danielpalme/ReportGenerator-GitHub-Action@fd404d06b34ea07a99ad9bf691bfc0b2cb9fcdb4 # 5.6.3
         with:
           reports: ${{ runner.temp }}/testresults/**/coverage.cobertura.xml
           targetdir: ${{ runner.temp }}/coverage
