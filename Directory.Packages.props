@@ -126,7 +126,7 @@
          (compiled against 2.x) is never used. Stay >= 3.1.9.
          Referenced directly in Dhadgar.AppHost and Dhadgar.AppHost.Tests.
          Remove once Aspire's StreamJsonRpc floors a patched MessagePack. -->
-    <PackageVersion Include="MessagePack" Version="3.1.12" />
+    <PackageVersion Include="MessagePack" Version="4.1.1" />
     <PackageVersion Include="Aspire.Hosting.PostgreSQL" Version="13.6.4" />
     <PackageVersion Include="Aspire.Hosting.Redis" Version="13.6.4" />
     <PackageVersion Include="Aspire.Hosting.RabbitMQ" Version="13.6.4" />
